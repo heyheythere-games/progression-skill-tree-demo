@@ -1,12 +1,13 @@
-# RPG Skill Tree & XP System: playable demo
+# RPG Skill Tree & XP System · Windows demo
 
-Play the demo of **RPG Skill Tree & XP System**, an Unreal Engine plugin by heyheythere, before you buy it.
+Earn experience, spend points in a skill tree and try a second jump to reach the ledge.
 
 ## Download
 
-- [Latest release](../../releases/latest): `ProgressionDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `ProgressionDemo13.exe`.
-- The demo shows the plugin's version 1.3.0, the same one sold on Fab.
+[Get the 64-bit Windows demo](https://github.com/heyheythere-games/progression-skill-tree-demo/releases/latest) for Windows 10 or 11.
+Extract **ProgressionDemo14-Win64.zip** and run **ProgressionDemo14.exe**.
+
+This demo shows version 1.4.0. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -29,5 +30,4 @@ Play the demo of **RPG Skill Tree & XP System**, an Unreal Engine plugin by heyh
 
 ## More
 
-- Guide: https://heyheythere.com/docs/progression-skill-tree/
-- Support: spyridwn.pd@gmail.com
+[Illustrated guide](https://heyheythere.com/docs/progression-skill-tree/) · [Support](mailto:spyridwn.pd@gmail.com)
