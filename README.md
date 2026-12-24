@@ -5,9 +5,9 @@ Earn experience, spend points in a skill tree and try a second jump to reach the
 ## Download
 
 [Get the 64-bit Windows demo](https://github.com/heyheythere-games/progression-skill-tree-demo/releases/latest) for Windows 10 or 11.
-Extract **ProgressionDemo14-Win64.zip** and run **ProgressionDemo14.exe**.
+Extract **ProgressionDemo-Win64.zip** and run **ProgressionDemo.exe**.
 
-This demo shows version 1.4.0. The version available on Fab may differ while updates are under review.
+This demo shows version 1.5.0. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
